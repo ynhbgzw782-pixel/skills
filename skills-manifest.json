@@ -1,303 +1,352 @@
-﻿{
-    "generatedAt":  "2026-06-10T09:23:26.4006901+08:00",
-    "total":  49,
-    "excluded":  [
-                     ".system"
-                 ],
-    "skills":  [
-                   {
-                       "name":  "add-lang",
-                       "path":  "skills/add-lang",
-                       "hasSkillMd":  true,
-                       "fileCount":  1
-                   },
-                   {
-                       "name":  "agent-eval",
-                       "path":  "skills/agent-eval",
-                       "hasSkillMd":  true,
-                       "fileCount":  2
-                   },
-                   {
-                       "name":  "baoyu-article-illustrator",
-                       "path":  "skills/baoyu-article-illustrator",
-                       "hasSkillMd":  true,
-                       "fileCount":  37
-                   },
-                   {
-                       "name":  "baoyu-comic",
-                       "path":  "skills/baoyu-comic",
-                       "hasSkillMd":  true,
-                       "fileCount":  39
-                   },
-                   {
-                       "name":  "baoyu-compress-image",
-                       "path":  "skills/baoyu-compress-image",
-                       "hasSkillMd":  true,
-                       "fileCount":  2
-                   },
-                   {
-                       "name":  "baoyu-cover-image",
-                       "path":  "skills/baoyu-cover-image",
-                       "hasSkillMd":  true,
-                       "fileCount":  35
-                   },
-                   {
-                       "name":  "baoyu-danger-gemini-web",
-                       "path":  "skills/baoyu-danger-gemini-web",
-                       "hasSkillMd":  true,
-                       "fileCount":  28
-                   },
-                   {
-                       "name":  "baoyu-danger-x-to-markdown",
-                       "path":  "skills/baoyu-danger-x-to-markdown",
-                       "hasSkillMd":  true,
-                       "fileCount":  20
-                   },
-                   {
-                       "name":  "baoyu-diagram",
-                       "path":  "skills/baoyu-diagram",
-                       "hasSkillMd":  true,
-                       "fileCount":  6
-                   },
-                   {
-                       "name":  "baoyu-electron-extract",
-                       "path":  "skills/baoyu-electron-extract",
-                       "hasSkillMd":  true,
-                       "fileCount":  3
-                   },
-                   {
-                       "name":  "baoyu-format-markdown",
-                       "path":  "skills/baoyu-format-markdown",
-                       "hasSkillMd":  true,
-                       "fileCount":  8
-                   },
-                   {
-                       "name":  "baoyu-image-gen",
-                       "path":  "skills/baoyu-image-gen",
-                       "hasSkillMd":  true,
-                       "fileCount":  46
-                   },
-                   {
-                       "name":  "baoyu-infographic",
-                       "path":  "skills/baoyu-infographic",
-                       "hasSkillMd":  true,
-                       "fileCount":  50
-                   },
-                   {
-                       "name":  "baoyu-markdown-to-html",
-                       "path":  "skills/baoyu-markdown-to-html",
-                       "hasSkillMd":  true,
-                       "fileCount":  5
-                   },
-                   {
-                       "name":  "baoyu-post-to-wechat",
-                       "path":  "skills/baoyu-post-to-wechat",
-                       "hasSkillMd":  true,
-                       "fileCount":  29
-                   },
-                   {
-                       "name":  "baoyu-post-to-weibo",
-                       "path":  "skills/baoyu-post-to-weibo",
-                       "hasSkillMd":  true,
-                       "fileCount":  9
-                   },
-                   {
-                       "name":  "baoyu-post-to-x",
-                       "path":  "skills/baoyu-post-to-x",
-                       "hasSkillMd":  true,
-                       "fileCount":  16
-                   },
-                   {
-                       "name":  "baoyu-slide-deck",
-                       "path":  "skills/baoyu-slide-deck",
-                       "hasSkillMd":  true,
-                       "fileCount":  35
-                   },
-                   {
-                       "name":  "baoyu-translate",
-                       "path":  "skills/baoyu-translate",
-                       "hasSkillMd":  true,
-                       "fileCount":  11
-                   },
-                   {
-                       "name":  "baoyu-url-to-markdown",
-                       "path":  "skills/baoyu-url-to-markdown",
-                       "hasSkillMd":  true,
-                       "fileCount":  48
-                   },
-                   {
-                       "name":  "baoyu-wechat-summary",
-                       "path":  "skills/baoyu-wechat-summary",
-                       "hasSkillMd":  true,
-                       "fileCount":  4
-                   },
-                   {
-                       "name":  "baoyu-xhs-images",
-                       "path":  "skills/baoyu-xhs-images",
-                       "hasSkillMd":  true,
-                       "fileCount":  29
-                   },
-                   {
-                       "name":  "baoyu-youtube-transcript",
-                       "path":  "skills/baoyu-youtube-transcript",
-                       "hasSkillMd":  true,
-                       "fileCount":  9
-                   },
-                   {
-                       "name":  "brainstorming",
-                       "path":  "skills/brainstorming",
-                       "hasSkillMd":  true,
-                       "fileCount":  8
-                   },
-                   {
-                       "name":  "code-simplifier",
-                       "path":  "skills/code-simplifier",
-                       "hasSkillMd":  true,
-                       "fileCount":  1
-                   },
-                   {
-                       "name":  "context-compression",
-                       "path":  "skills/context-compression",
-                       "hasSkillMd":  true,
-                       "fileCount":  1
-                   },
-                   {
-                       "name":  "context-engineering",
-                       "path":  "skills/context-engineering",
-                       "hasSkillMd":  true,
-                       "fileCount":  1
-                   },
-                   {
-                       "name":  "context-optimizer",
-                       "path":  "skills/context-optimizer",
-                       "hasSkillMd":  true,
-                       "fileCount":  1
-                   },
-                   {
-                       "name":  "copywriting",
-                       "path":  "skills/copywriting",
-                       "hasSkillMd":  true,
-                       "fileCount":  3
-                   },
-                   {
-                       "name":  "defuddle",
-                       "path":  "skills/defuddle",
-                       "hasSkillMd":  true,
-                       "fileCount":  1
-                   },
-                   {
-                       "name":  "design-patterns",
-                       "path":  "skills/design-patterns",
-                       "hasSkillMd":  true,
-                       "fileCount":  1
-                   },
-                   {
-                       "name":  "find-skills",
-                       "path":  "skills/find-skills",
-                       "hasSkillMd":  true,
-                       "fileCount":  1
-                   },
-                   {
-                       "name":  "issue-triage",
-                       "path":  "skills/issue-triage",
-                       "hasSkillMd":  true,
-                       "fileCount":  2
-                   },
-                   {
-                       "name":  "json-canvas",
-                       "path":  "skills/json-canvas",
-                       "hasSkillMd":  true,
-                       "fileCount":  2
-                   },
-                   {
-                       "name":  "mcp-builder",
-                       "path":  "skills/mcp-builder",
-                       "hasSkillMd":  true,
-                       "fileCount":  10
-                   },
-                   {
-                       "name":  "obsidian-bases",
-                       "path":  "skills/obsidian-bases",
-                       "hasSkillMd":  true,
-                       "fileCount":  2
-                   },
-                   {
-                       "name":  "obsidian-cli",
-                       "path":  "skills/obsidian-cli",
-                       "hasSkillMd":  true,
-                       "fileCount":  1
-                   },
-                   {
-                       "name":  "obsidian-markdown",
-                       "path":  "skills/obsidian-markdown",
-                       "hasSkillMd":  true,
-                       "fileCount":  4
-                   },
-                   {
-                       "name":  "opencontext",
-                       "path":  "skills/opencontext",
-                       "hasSkillMd":  true,
-                       "fileCount":  8
-                   },
-                   {
-                       "name":  "performance",
-                       "path":  "skills/performance",
-                       "hasSkillMd":  true,
-                       "fileCount":  1
-                   },
-                   {
-                       "name":  "pr-review",
-                       "path":  "skills/pr-review",
-                       "hasSkillMd":  true,
-                       "fileCount":  1
-                   },
-                   {
-                       "name":  "pr-triage",
-                       "path":  "skills/pr-triage",
-                       "hasSkillMd":  true,
-                       "fileCount":  2
-                   },
-                   {
-                       "name":  "repo-recap",
-                       "path":  "skills/repo-recap",
-                       "hasSkillMd":  true,
-                       "fileCount":  1
-                   },
-                   {
-                       "name":  "rtk-tdd",
-                       "path":  "skills/rtk-tdd",
-                       "hasSkillMd":  true,
-                       "fileCount":  2
-                   },
-                   {
-                       "name":  "security-guardian",
-                       "path":  "skills/security-guardian",
-                       "hasSkillMd":  true,
-                       "fileCount":  1
-                   },
-                   {
-                       "name":  "ship",
-                       "path":  "skills/ship",
-                       "hasSkillMd":  true,
-                       "fileCount":  1
-                   },
-                   {
-                       "name":  "skill-creator",
-                       "path":  "skills/skill-creator",
-                       "hasSkillMd":  true,
-                       "fileCount":  7
-                   },
-                   {
-                       "name":  "tdd-rust",
-                       "path":  "skills/tdd-rust",
-                       "hasSkillMd":  true,
-                       "fileCount":  1
-                   },
-                   {
-                       "name":  "using-superpowers",
-                       "path":  "skills/using-superpowers",
-                       "hasSkillMd":  true,
-                       "fileCount":  4
-                   }
-               ]
+{
+  "generatedAt": "2026-06-10T01:31:03.229Z",
+  "total": 49,
+  "excluded": [
+    ".system"
+  ],
+  "skills": [
+    {
+      "category": "core",
+      "name": "context-engineering",
+      "path": "skills/core/context-engineering",
+      "hasSkillMd": true,
+      "fileCount": 1
+    },
+    {
+      "category": "core",
+      "name": "context-optimizer",
+      "path": "skills/core/context-optimizer",
+      "hasSkillMd": true,
+      "fileCount": 1
+    },
+    {
+      "category": "core",
+      "name": "context-compression",
+      "path": "skills/core/context-compression",
+      "hasSkillMd": true,
+      "fileCount": 1
+    },
+    {
+      "category": "core",
+      "name": "opencontext",
+      "path": "skills/core/opencontext",
+      "hasSkillMd": true,
+      "fileCount": 8
+    },
+    {
+      "category": "core",
+      "name": "brainstorming",
+      "path": "skills/core/brainstorming",
+      "hasSkillMd": true,
+      "fileCount": 8
+    },
+    {
+      "category": "core",
+      "name": "security-guardian",
+      "path": "skills/core/security-guardian",
+      "hasSkillMd": true,
+      "fileCount": 1
+    },
+    {
+      "category": "core",
+      "name": "performance",
+      "path": "skills/core/performance",
+      "hasSkillMd": true,
+      "fileCount": 1
+    },
+    {
+      "category": "core",
+      "name": "using-superpowers",
+      "path": "skills/core/using-superpowers",
+      "hasSkillMd": true,
+      "fileCount": 4
+    },
+    {
+      "category": "core",
+      "name": "find-skills",
+      "path": "skills/core/find-skills",
+      "hasSkillMd": true,
+      "fileCount": 1
+    },
+    {
+      "category": "writing",
+      "name": "copywriting",
+      "path": "skills/writing/copywriting",
+      "hasSkillMd": true,
+      "fileCount": 3
+    },
+    {
+      "category": "writing",
+      "name": "baoyu-translate",
+      "path": "skills/writing/baoyu-translate",
+      "hasSkillMd": true,
+      "fileCount": 11
+    },
+    {
+      "category": "writing",
+      "name": "baoyu-format-markdown",
+      "path": "skills/writing/baoyu-format-markdown",
+      "hasSkillMd": true,
+      "fileCount": 8
+    },
+    {
+      "category": "writing",
+      "name": "baoyu-markdown-to-html",
+      "path": "skills/writing/baoyu-markdown-to-html",
+      "hasSkillMd": true,
+      "fileCount": 5
+    },
+    {
+      "category": "reading",
+      "name": "defuddle",
+      "path": "skills/reading/defuddle",
+      "hasSkillMd": true,
+      "fileCount": 1
+    },
+    {
+      "category": "reading",
+      "name": "baoyu-url-to-markdown",
+      "path": "skills/reading/baoyu-url-to-markdown",
+      "hasSkillMd": true,
+      "fileCount": 48
+    },
+    {
+      "category": "reading",
+      "name": "baoyu-youtube-transcript",
+      "path": "skills/reading/baoyu-youtube-transcript",
+      "hasSkillMd": true,
+      "fileCount": 9
+    },
+    {
+      "category": "media",
+      "name": "baoyu-article-illustrator",
+      "path": "skills/media/baoyu-article-illustrator",
+      "hasSkillMd": true,
+      "fileCount": 37
+    },
+    {
+      "category": "media",
+      "name": "baoyu-comic",
+      "path": "skills/media/baoyu-comic",
+      "hasSkillMd": true,
+      "fileCount": 39
+    },
+    {
+      "category": "media",
+      "name": "baoyu-cover-image",
+      "path": "skills/media/baoyu-cover-image",
+      "hasSkillMd": true,
+      "fileCount": 35
+    },
+    {
+      "category": "media",
+      "name": "baoyu-image-gen",
+      "path": "skills/media/baoyu-image-gen",
+      "hasSkillMd": true,
+      "fileCount": 46
+    },
+    {
+      "category": "media",
+      "name": "baoyu-infographic",
+      "path": "skills/media/baoyu-infographic",
+      "hasSkillMd": true,
+      "fileCount": 50
+    },
+    {
+      "category": "media",
+      "name": "baoyu-xhs-images",
+      "path": "skills/media/baoyu-xhs-images",
+      "hasSkillMd": true,
+      "fileCount": 29
+    },
+    {
+      "category": "media",
+      "name": "baoyu-slide-deck",
+      "path": "skills/media/baoyu-slide-deck",
+      "hasSkillMd": true,
+      "fileCount": 35
+    },
+    {
+      "category": "media",
+      "name": "baoyu-compress-image",
+      "path": "skills/media/baoyu-compress-image",
+      "hasSkillMd": true,
+      "fileCount": 2
+    },
+    {
+      "category": "media",
+      "name": "baoyu-diagram",
+      "path": "skills/media/baoyu-diagram",
+      "hasSkillMd": true,
+      "fileCount": 6
+    },
+    {
+      "category": "publishing",
+      "name": "baoyu-post-to-wechat",
+      "path": "skills/publishing/baoyu-post-to-wechat",
+      "hasSkillMd": true,
+      "fileCount": 29
+    },
+    {
+      "category": "publishing",
+      "name": "baoyu-post-to-weibo",
+      "path": "skills/publishing/baoyu-post-to-weibo",
+      "hasSkillMd": true,
+      "fileCount": 9
+    },
+    {
+      "category": "publishing",
+      "name": "baoyu-post-to-x",
+      "path": "skills/publishing/baoyu-post-to-x",
+      "hasSkillMd": true,
+      "fileCount": 16
+    },
+    {
+      "category": "special",
+      "name": "baoyu-danger-gemini-web",
+      "path": "skills/special/baoyu-danger-gemini-web",
+      "hasSkillMd": true,
+      "fileCount": 28
+    },
+    {
+      "category": "special",
+      "name": "baoyu-danger-x-to-markdown",
+      "path": "skills/special/baoyu-danger-x-to-markdown",
+      "hasSkillMd": true,
+      "fileCount": 20
+    },
+    {
+      "category": "special",
+      "name": "baoyu-electron-extract",
+      "path": "skills/special/baoyu-electron-extract",
+      "hasSkillMd": true,
+      "fileCount": 3
+    },
+    {
+      "category": "special",
+      "name": "baoyu-wechat-summary",
+      "path": "skills/special/baoyu-wechat-summary",
+      "hasSkillMd": true,
+      "fileCount": 4
+    },
+    {
+      "category": "obsidian",
+      "name": "obsidian-cli",
+      "path": "skills/obsidian/obsidian-cli",
+      "hasSkillMd": true,
+      "fileCount": 1
+    },
+    {
+      "category": "obsidian",
+      "name": "obsidian-markdown",
+      "path": "skills/obsidian/obsidian-markdown",
+      "hasSkillMd": true,
+      "fileCount": 4
+    },
+    {
+      "category": "obsidian",
+      "name": "obsidian-bases",
+      "path": "skills/obsidian/obsidian-bases",
+      "hasSkillMd": true,
+      "fileCount": 2
+    },
+    {
+      "category": "obsidian",
+      "name": "json-canvas",
+      "path": "skills/obsidian/json-canvas",
+      "hasSkillMd": true,
+      "fileCount": 2
+    },
+    {
+      "category": "code",
+      "name": "add-lang",
+      "path": "skills/code/add-lang",
+      "hasSkillMd": true,
+      "fileCount": 1
+    },
+    {
+      "category": "code",
+      "name": "agent-eval",
+      "path": "skills/code/agent-eval",
+      "hasSkillMd": true,
+      "fileCount": 2
+    },
+    {
+      "category": "code",
+      "name": "code-simplifier",
+      "path": "skills/code/code-simplifier",
+      "hasSkillMd": true,
+      "fileCount": 1
+    },
+    {
+      "category": "code",
+      "name": "design-patterns",
+      "path": "skills/code/design-patterns",
+      "hasSkillMd": true,
+      "fileCount": 1
+    },
+    {
+      "category": "code",
+      "name": "issue-triage",
+      "path": "skills/code/issue-triage",
+      "hasSkillMd": true,
+      "fileCount": 2
+    },
+    {
+      "category": "code",
+      "name": "mcp-builder",
+      "path": "skills/code/mcp-builder",
+      "hasSkillMd": true,
+      "fileCount": 10
+    },
+    {
+      "category": "code",
+      "name": "pr-review",
+      "path": "skills/code/pr-review",
+      "hasSkillMd": true,
+      "fileCount": 1
+    },
+    {
+      "category": "code",
+      "name": "pr-triage",
+      "path": "skills/code/pr-triage",
+      "hasSkillMd": true,
+      "fileCount": 2
+    },
+    {
+      "category": "code",
+      "name": "repo-recap",
+      "path": "skills/code/repo-recap",
+      "hasSkillMd": true,
+      "fileCount": 1
+    },
+    {
+      "category": "code",
+      "name": "rtk-tdd",
+      "path": "skills/code/rtk-tdd",
+      "hasSkillMd": true,
+      "fileCount": 2
+    },
+    {
+      "category": "code",
+      "name": "ship",
+      "path": "skills/code/ship",
+      "hasSkillMd": true,
+      "fileCount": 1
+    },
+    {
+      "category": "code",
+      "name": "skill-creator",
+      "path": "skills/code/skill-creator",
+      "hasSkillMd": true,
+      "fileCount": 7
+    },
+    {
+      "category": "code",
+      "name": "tdd-rust",
+      "path": "skills/code/tdd-rust",
+      "hasSkillMd": true,
+      "fileCount": 1
+    }
+  ]
 }

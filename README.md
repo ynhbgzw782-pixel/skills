@@ -1,28 +1,28 @@
-# Skills Pack
+# Skills 仓库
 
-这个仓库保存了当前已安装的 Codex skills。
+这个仓库收纳了我当前已安装的 Codex skills。
 
 ## 目录结构
 
-- `skills/`：每个子目录对应一个已安装 skill
-- 已排除 `.system/`，只保留可直接使用的用户 skills
+- `skills/core/`：上下文、压缩、记忆、基础治理
+- `skills/writing/`：写作、翻译、Markdown 处理
+- `skills/reading/`：网页、视频、链接内容提取
+- `skills/media/`：图片、插图、封面、图表、PPT
+- `skills/publishing/`：公众号、微博、X 发布
+- `skills/special/`：特殊来源或高风险转换类工具
+- `skills/obsidian/`：Obsidian 相关工具
+- `skills/code/`：代码、评审、TDD、MCP、发布
 
-## 当前打包内容
+## 当前数量
 
-总计：`47` 个 skills
-
-包含：
-- `context-engineering`
-- `context-optimizer`
-- `context-compression`
-- `opencontext`
-- `brainstorming`
-- `security-guardian`
-- `copywriting`
-- `defuddle`
-- `baoyu-*` 系列
-- 以及其它已安装 skills
+共 `49` 个 skills。
 
 ## 说明
 
-每个 skill 目录都保留原始 `SKILL.md` 和相关引用文件，方便后续直接同步、复制或二次发布。
+- 每个 skill 目录都保留原始 `SKILL.md` 和相关引用文件
+- `skills-manifest.json` 是机器可读清单
+- `reorganize-skills.js` 是重组脚本，可重复运行
+
+## 备注
+
+`skills/.system/` 未纳入打包内容。
