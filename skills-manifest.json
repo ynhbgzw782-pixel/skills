@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-06-10T03:13:43.165Z",
+  "generatedAt": "2026-06-10T03:26:53.176Z",
   "total": 55,
   "excluded": [
     ".system"
@@ -77,36 +77,36 @@
     },
     {
       "category": "core",
-      "name": "docx",
-      "path": "skills/core/docx",
-      "hasSkillMd": true,
-      "fileCount": 61
-    },
-    {
-      "category": "core",
-      "name": "pdf",
-      "path": "skills/core/pdf",
-      "hasSkillMd": true,
-      "fileCount": 4
-    },
-    {
-      "category": "core",
       "name": "playwright",
       "path": "skills/core/playwright",
       "hasSkillMd": true,
       "fileCount": 9
     },
     {
-      "category": "core",
+      "category": "office",
+      "name": "docx",
+      "path": "skills/office/docx",
+      "hasSkillMd": true,
+      "fileCount": 61
+    },
+    {
+      "category": "office",
+      "name": "pdf",
+      "path": "skills/office/pdf",
+      "hasSkillMd": true,
+      "fileCount": 4
+    },
+    {
+      "category": "office",
       "name": "ppt-master",
-      "path": "skills/core/ppt-master",
+      "path": "skills/office/ppt-master",
       "hasSkillMd": true,
       "fileCount": 12109
     },
     {
-      "category": "core",
+      "category": "office",
       "name": "xlsx",
-      "path": "skills/core/xlsx",
+      "path": "skills/office/xlsx",
       "hasSkillMd": true,
       "fileCount": 54
     },

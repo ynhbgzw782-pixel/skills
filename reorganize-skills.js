@@ -16,12 +16,9 @@ const categoryMap = {
     "performance",
     "using-superpowers",
     "find-skills",
-    "docx",
-    "pdf",
     "playwright",
-    "ppt-master",
-    "xlsx",
   ],
+  office: ["docx", "pdf", "ppt-master", "xlsx"],
   writing: ["copywriting", "baoyu-translate", "baoyu-format-markdown", "baoyu-markdown-to-html"],
   reading: ["defuddle", "baoyu-url-to-markdown", "baoyu-youtube-transcript"],
   media: [
@@ -64,8 +61,22 @@ function ensureDir(dir) {
   fs.mkdirSync(dir, { recursive: true });
 }
 
+function findSkillSource(skillName) {
+  const direct = path.join(skillsRoot, skillName);
+  if (fs.existsSync(direct)) return direct;
+
+  for (const entry of fs.readdirSync(skillsRoot, { withFileTypes: true })) {
+    if (!entry.isDirectory()) continue;
+    if (entry.name === ".system") continue;
+    const nested = path.join(skillsRoot, entry.name, skillName);
+    if (fs.existsSync(nested)) return nested;
+  }
+
+  return direct;
+}
+
 function moveSkill(skillName, category) {
-  const src = path.join(skillsRoot, skillName);
+  const src = findSkillSource(skillName);
   const destDir = path.join(skillsRoot, category);
   const dest = path.join(destDir, skillName);
   if (!fs.existsSync(src)) {
